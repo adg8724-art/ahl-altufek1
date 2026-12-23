@@ -1,0 +1,21 @@
+{
+  "name": "ahl-altawfiq-pos",
+  "version": "1.0.0",
+  "description": "نظام الإقفالات اليومية لنقاط البيع - شركة أهل التوفيق",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build-win": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.ahlaltawfiq.pos",
+    "productName": "AhlAlTawfiqPOS",
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}
